@@ -1,0 +1,12 @@
+@use 'variables' as *;
+
+.feed {
+  height: $feed-height;
+  overflow-y: scroll;
+  scroll-snap-type: y mandatory;
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
